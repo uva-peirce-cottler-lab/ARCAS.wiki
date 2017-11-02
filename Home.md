@@ -13,3 +13,4 @@ _These datasets are generated in real time_
 2. SimExp_StatsComparisonGeneric.m: Generates a simulated experiment with two study groups with a change in vessel and cell density, and then compares results of measuring intercellular colocalization with generic statistics and the CELLCOAV test.
 3. SimExp_CircePacking_ImgSize_Driver.m: Calculates circle packing ratio for randomly placed non-overlapping fully contained pixelated circles within images of different sizes. Demonstrates packing ratio changes with image dimension.
 4. SimExp_CircePacking_KernelSweep_Driver.m: Calculates circle packing ratio for randomly placed non-overlapping fully contained pixelated circles with a range of circle diameters.
+5. SimExp_ImageJoining.m: Validates method of joining data from images in a single biological replicate (combines CDVF, sums colocalizaing cells, sums noncolocalizing cells).
